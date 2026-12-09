@@ -1,4 +1,5 @@
-('C:\\Users\\jtk01\\PycharmProjects\\PythonPDFReader\\build\\main\\PYZ-00.pyz',
+('C:\\Users\\jtk01\\PycharmProjects\\PythonPDFReader\\build\\Steel '
+ 'Sight\\PYZ-00.pyz',
  [('PIL',
    'C:\\Users\\jtk01\\PycharmProjects\\PythonPDFReader\\.venv\\Lib\\site-packages\\PIL\\__init__.py',
    'PYMODULE'),
